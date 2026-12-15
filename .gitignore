@@ -1,0 +1,9 @@
+
+# Secrets: never commit local credentials (secrets audit 2026-12-14)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.dev.vars
+.netlify/
